@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+     <style>
+        input{
+            width: 400px;
+            height: 40px;
+            padding-right: 40px;
+        }
+
+        .password-wrapper{
+            position: relative;
+            width: 400px;
+        }
+
+        #eye{
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            width: 20px;
+            cursor: pointer;
+        }
+
+        button{
+            width: 409px;
+            height: 49px;
+            background-color: lightblue;
+            border: none;
+            color: white;
+            text-align: left;
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+<body>
+
+    <input type="email" placeholder="Enter your Email"><br><br>
+
+    <div class="password-wrapper">
+        <input id="password" type="password" class="password" placeholder="Enter your Password">
+        <i onclick="eye()" class="fa-solid fa-eye-slash" id="eye"></i>
+    </div>
+
+    <br><br>
+
+    <button>Log in</button>
+    <script src="script.js"></script>
+</body>
+</html>
